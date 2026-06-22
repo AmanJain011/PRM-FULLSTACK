@@ -2,6 +2,11 @@ import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { ScheduleModule } from '@nestjs/schedule';
+import { AuthModule } from './modules/auth/auth.module';
+import { User } from '@modules/user/entities/user.entity';
+import { UserSecurity } from '@modules/user/entities/user-security.entity';
+import { PasswordHistory } from '@modules/user/entities/password-history.entity';
+import { UserRole } from '@modules/user/entities/user-role.entity';
 
 @Module({
   imports: [
@@ -15,9 +20,15 @@ import { ScheduleModule } from '@nestjs/schedule';
       ssl: {
         rejectUnauthorized: false, // Required for Neon
       },
-      entities: [],
+      entities: [
+        User,
+        UserSecurity,
+        PasswordHistory,
+        UserRole,
+      ],
       synchronize: true,
     }),
+    AuthModule,
   ],
 })
 export class AppModule {}
