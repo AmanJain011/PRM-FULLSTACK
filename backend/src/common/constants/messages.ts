@@ -1,0 +1,65 @@
+/**
+ * Centralized constant strings for the PRM application.
+ * Follows SOLID principles and removes hardcoded string duplicates.
+ */
+export const SYSTEM_MESSAGES = {
+  ERROR: {
+    USER_NOT_FOUND: 'User with ID {id} not found',
+    USER_NOT_FOUND_GENERIC: 'User not found',
+    USERNAME_EXISTS: 'Username already exists',
+    EMAIL_EXISTS: 'Email address already exists',
+    EMPLOYEE_CODE_EXISTS: 'Employee code already exists',
+    INVALID_CREDENTIALS: 'Invalid username or password',
+    ACCOUNT_DEACTIVATED: 'User account is deactivated',
+    INACTIVE_CHANGE_PASSWORD: 'Cannot change password for inactive user',
+    OTP_EXPIRED: 'OTP has expired. Please request a new one.',
+    OTP_INVALID: 'Invalid OTP',
+    PASSWORD_MISMATCH: 'Passwords do not match',
+    UNAUTHORIZED: 'Unauthorized access',
+    FORBIDDEN: 'Forbidden resource',
+    PROJECT_NOT_FOUND: 'Project with ID {id} not found',
+    MILESTONE_NOT_FOUND: 'Milestone not found',
+    ALLOCATION_NOT_FOUND: 'Allocation not found',
+    TIMESHEET_NOT_FOUND: 'Timesheet not found',
+    SKILL_NOT_FOUND: 'Skill not found',
+    CATEGORY_NOT_FOUND: 'Skill category not found',
+    DEPARTMENT_NOT_FOUND: 'Department not found',
+    ROLE_NOT_FOUND: 'Role not found',
+    DUPLICATE_SKILL: 'Skill already assigned to user',
+    DUPLICATE_DEPARTMENT: 'User already belongs to this department',
+    DUPLICATE_ROLE: 'User already assigned this role',
+    // Auth
+    USER_NO_EMAIL: 'User does not have a registered email address.',
+    USER_NOT_FOUND_OR_DEACTIVATED: 'User not found or deactivated',
+    ACCOUNT_LOCKED_UNTIL: 'Account is locked until {date}',
+    // Timesheet
+    INVALID_WEEK_START_DATE_FORMAT: 'Invalid week start date format',
+    WEEK_START_MUST_BE_MONDAY: 'Week start date must represent a Monday',
+    NO_FUTURE_TIMESHEETS: 'Cannot log timesheets for future weeks',
+    TIMESHEET_DUPLICATE: 'Timesheet has already been submitted for this week',
+    TIMESHEET_ALREADY_APPROVED: 'Timesheet is already approved',
+    WEEKLY_HOURS_EXCEEDED: 'Total weekly hours cannot exceed {max} hours (Attempted: {actual} hours)',
+    // Project
+    PROJECT_DATE_ORDER: 'Start date must be strictly before end date',
+    MANAGER_ROLE_REQUIRED: 'Assigned manager must have MANAGER or ADMIN role',
+    MILESTONE_DATE_OUT_OF_BOUNDS: 'Milestone due date must lie within the project start date and end date boundary',
+    // Allocation
+    ALLOCATION_DATE_ORDER: 'From date must be strictly before to date',
+    ALLOCATION_DEACTIVATED_USER: 'Cannot allocate a deactivated employee profile',
+    ALLOCATION_PROJECT_ON_HOLD: 'Cannot allocate resources to a project that is ON_HOLD',
+  },
+  SUCCESS: {
+    USER_CREATED: 'User created successfully.',
+    USER_DEACTIVATED: 'User deactivated successfully',
+    USER_REACTIVATED: 'User reactivated successfully',
+    USER_UPDATED: 'User updated successfully',
+    PASSWORD_RESET: 'Password reset successfully',
+    PASSWORD_CHANGED: 'Password changed successfully',
+    OTP_SENT: 'If the user exists, an OTP will be sent to their registered email address.',
+    PROJECT_CREATED: 'Project created successfully',
+    PROJECT_UPDATED: 'Project updated successfully',
+    ALLOCATION_CREATED: 'Allocation created successfully',
+    TIMESHEET_SUBMITTED: 'Timesheet submitted successfully',
+    TIMESHEET_APPROVED: 'Timesheet approved successfully',
+  },
+};
