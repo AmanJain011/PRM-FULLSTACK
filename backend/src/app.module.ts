@@ -8,6 +8,7 @@ import { ProjectModule } from './modules/project/project.module';
 import { AllocationModule } from './modules/allocation/allocation.module';
 import { TimesheetModule } from './modules/timesheet/timesheet.module';
 import { SchedulerModule } from './modules/scheduler/scheduler.module';
+import { EmailModule } from './core/email/email.module';
 import { User } from '@modules/user/entities/user.entity';
 import { UserSecurity } from '@modules/user/entities/user-security.entity';
 import { PasswordHistory } from '@modules/user/entities/password-history.entity';
@@ -67,6 +68,7 @@ import { EntryActivityTag } from '@modules/timesheet/entities/entry-activity-tag
     AllocationModule,
     TimesheetModule,
     SchedulerModule,
+    EmailModule,
   ],
 })
 export class AppModule {}
