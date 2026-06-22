@@ -10,6 +10,8 @@ import { TimesheetModule } from './modules/timesheet/timesheet.module';
 import { SchedulerModule } from './modules/scheduler/scheduler.module';
 import { EmailModule } from './core/email/email.module';
 import { AiModule } from './modules/ai/ai.module';
+import { SystemConfigModule } from './modules/system-config/system-config.module';
+import { DashboardModule } from './modules/dashboard/dashboard.module';
 import { User } from '@modules/user/entities/user.entity';
 import { UserSecurity } from '@modules/user/entities/user-security.entity';
 import { PasswordHistory } from '@modules/user/entities/password-history.entity';
@@ -28,6 +30,7 @@ import { Timesheet } from '@modules/timesheet/entities/timesheet.entity';
 import { TimesheetEntry } from '@modules/timesheet/entities/timesheet-entry.entity';
 import { ActivityTag } from '@modules/timesheet/entities/activity-tag.entity';
 import { EntryActivityTag } from '@modules/timesheet/entities/entry-activity-tag.entity';
+import { SystemConfiguration } from '@modules/system-config/entities/system-configuration.entity';
 
 @Module({
   imports: [
@@ -60,6 +63,7 @@ import { EntryActivityTag } from '@modules/timesheet/entities/entry-activity-tag
         TimesheetEntry,
         ActivityTag,
         EntryActivityTag,
+        SystemConfiguration,
       ],
       synchronize: true,
     }),
@@ -71,6 +75,8 @@ import { EntryActivityTag } from '@modules/timesheet/entities/entry-activity-tag
     SchedulerModule,
     EmailModule,
     AiModule,
+    SystemConfigModule,
+    DashboardModule,
   ],
 })
 export class AppModule {}
